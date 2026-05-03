@@ -1,0 +1,85 @@
+{
+  "navbar": {
+    "equipment": "Equipment",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "loginSignup": "Login / Signup",
+    "getStarted": "Get Started"
+  },
+  "home": {
+    "revolutionizing": "Revolutionizing Agriculture",
+    "rentSmart": "Rent Smart.",
+    "farmSmart": "Farm Smart.",
+    "subtitle": "The premier platform connecting farmers with modern equipment owners. Share resources, reduce costs, and maximize your yield.",
+    "explore": "Explore Equipment",
+    "getStarted": "Get Started",
+    "whyChoose": "Why Choose AgroShare?",
+    "seamlessExp": "We provide a seamless experience for both equipment owners and farmers looking to optimize their operations.",
+    "locationBased": "Location Based",
+    "locationDesc": "Find equipment near your farm. Our smart map integration shows you the closest available resources.",
+    "secureBookings": "Secure Bookings",
+    "secureDesc": "Safe and transparent booking system. verified owners and secure payment processes.",
+    "smartFarming": "Smart Farming",
+    "smartDesc": "Get AI-powered recommendations on the best equipment to use based on your specific crop type.",
+    "activeFarmers": "Active Farmers",
+    "equipmentListed": "Equipment Listed",
+    "successBookings": "Successful Bookings",
+    "satisfactionRate": "Satisfaction Rate"
+  },
+  "login": {
+    "welcomeBack": "Welcome back",
+    "createAccount": "Create an account",
+    "signInSub": "Sign in to access your dashboard",
+    "joinSub": "Join AgroShare to rent or list equipment",
+    "fullName": "Full Name",
+    "email": "Email address",
+    "password": "Password",
+    "iam": "I am a...",
+    "farmer": "Farmer",
+    "owner": "Owner",
+    "signInBtn": "Sign In",
+    "createBtn": "Create Account",
+    "noAccount": "Don't have an account? Sign up",
+    "hasAccount": "Already have an account? Sign in"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {{name}}",
+    "overview": "Here's an overview of your {{role}} account.",
+    "activeBookings": "Active Bookings",
+    "savedEquipment": "Saved Equipment",
+    "totalSpent": "Total Spent",
+    "profileStatus": "Profile Status",
+    "recentBookings": "Recent Bookings",
+    "confirmed": "Confirmed",
+    "aiRecommendations": "AI Recommendations",
+    "basedOn": "Based on your upcoming corn harvest:",
+    "perfectFor": "Perfect for your 50-acre corn field. Available 5 miles away.",
+    "viewOptions": "View Options"
+  },
+  "equipment": {
+    "available": "Equipment Available",
+    "findAndRent": "Find and rent the best equipment near you.",
+    "search": "Search equipment...",
+    "bookNow": "Book Now",
+    "book": "Book",
+    "day": "/day",
+    "milesAway": "{{count}} miles away"
+  },
+  "footer": {
+    "rights": "AgroShare Platform. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact"
+  },
+  "booking": {
+    "bookEquipment": "Book Equipment",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "totalPrice": "Total Price",
+    "confirmBooking": "Confirm Booking",
+    "cancel": "Cancel",
+    "days": "days"
+  }
+}
